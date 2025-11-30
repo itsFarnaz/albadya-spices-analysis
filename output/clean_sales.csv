@@ -1,0 +1,801 @@
+Date,OrderID,Customer,Email,City,Product,Category,UnitPrice,DiscountPrice,Quantity,Revenue,Weekday,Month,Week
+2024-06-25,ORD-10000,Layla A.,layla@example.com,Amsterdam,Baharat,Spice Blends,3.4,2.55,1,2.55,Tuesday,2024-06,26
+2024-08-23,ORD-10001,Hamed P.,hamed@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Friday,2024-08,34
+2024-10-26,ORD-10002,Yasmin R.,yasmin@example.com,The Hague,Za’atar,Spice Blends,4.81,4.09,1,4.09,Saturday,2024-10,43
+2024-05-24,ORD-10003,Yasmin R.,yasmin@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Friday,2024-05,21
+2024-07-07,ORD-10004,Ali Reza,ali@example.com,Haarlem,Baharat,Spice Blends,3.4,2.55,1,2.55,Sunday,2024-07,27
+2024-09-19,ORD-10005,Omid S.,omid@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Thursday,2024-09,38
+2024-10-17,ORD-10006,Layla A.,layla@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-10,42
+2024-08-06,ORD-10007,Omid S.,omid@example.com,Haarlem,Paprika Mild,Single Spice,4.55,3.87,1,3.87,Tuesday,2024-08,32
+2024-10-19,ORD-10008,Omid S.,omid@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Saturday,2024-10,42
+2024-07-02,ORD-10009,Mohammad K.,mohammad@example.com,Haarlem,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Tuesday,2024-07,27
+2024-10-24,ORD-10010,Farhad M.,farhad@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-10,43
+2024-06-28,ORD-10011,Ali Reza,ali@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Friday,2024-06,26
+2024-09-23,ORD-10012,Nina D.,nina@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,3,5.67,Monday,2024-09,39
+2024-08-26,ORD-10013,Mohammad K.,mohammad@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.33,3,6.99,Monday,2024-08,35
+2024-09-27,ORD-10014,Yasmin R.,yasmin@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.09,2,8.18,Friday,2024-09,39
+2024-09-04,ORD-10015,Sara J.,sara@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.45,3,4.35,Wednesday,2024-09,36
+2024-08-17,ORD-10016,Hamed P.,hamed@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Saturday,2024-08,33
+2024-09-13,ORD-10017,Omid S.,omid@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Friday,2024-09,37
+2024-07-08,ORD-10018,Nina D.,nina@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,2,9.62,Monday,2024-07,28
+2024-05-01,ORD-10019,Omid S.,omid@example.com,Utrecht,Baharat,Spice Blends,3.4,3.4,3,10.2,Wednesday,2024-05,18
+2024-07-16,ORD-10020,Farhad M.,farhad@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Tuesday,2024-07,29
+2024-09-16,ORD-10021,Farhad M.,farhad@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Monday,2024-09,38
+2024-05-29,ORD-10022,Nina D.,nina@example.com,Almere,Sumac,Single Spice,2.5,2.5,1,2.5,Wednesday,2024-05,22
+2024-09-02,ORD-10023,Sara J.,sara@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-09,36
+2024-06-12,ORD-10024,Omid S.,omid@example.com,Groningen,Sumac,Single Spice,2.5,2.5,3,7.5,Wednesday,2024-06,24
+2024-10-24,ORD-10025,Layla A.,layla@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Thursday,2024-10,43
+2024-08-04,ORD-10026,Saeed T.,saeed@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-08,31
+2024-05-06,ORD-10027,Hamed P.,hamed@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Monday,2024-05,19
+2024-10-09,ORD-10028,Ali Reza,ali@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-10,41
+2024-05-19,ORD-10029,Farhad M.,farhad@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Sunday,2024-05,20
+2024-09-16,ORD-10030,Mohammad K.,mohammad@example.com,Haarlem,Sumac,Single Spice,2.5,2.5,2,5.0,Monday,2024-09,38
+2024-06-18,ORD-10031,Sara J.,sara@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-06,25
+2024-08-28,ORD-10032,Ali Reza,ali@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Wednesday,2024-08,35
+2024-05-28,ORD-10033,Layla A.,layla@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Tuesday,2024-05,22
+2024-08-17,ORD-10034,Mohammad K.,mohammad@example.com,Almere,Turmeric,Single Spice,1.89,1.89,2,3.78,Saturday,2024-08,33
+2024-09-18,ORD-10035,Sara J.,sara@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Wednesday,2024-09,38
+2024-06-30,ORD-10036,Mohammad K.,mohammad@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-06,26
+2024-05-16,ORD-10037,Mohammad K.,mohammad@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Thursday,2024-05,20
+2024-08-25,ORD-10038,Omid S.,omid@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,2,6.8,Sunday,2024-08,34
+2024-06-09,ORD-10039,Layla A.,layla@example.com,Almere,Sumac,Single Spice,2.5,2.5,2,5.0,Sunday,2024-06,23
+2024-09-16,ORD-10040,Ali Reza,ali@example.com,The Hague,Shoarma kruiden,Spice Blends,4.38,3.29,2,6.58,Monday,2024-09,38
+2024-09-13,ORD-10041,Mohammad K.,mohammad@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.06,1,3.06,Friday,2024-09,37
+2024-09-30,ORD-10042,Sara J.,sara@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,4.96,2,9.92,Monday,2024-09,40
+2024-09-30,ORD-10043,Ali Reza,ali@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Monday,2024-09,40
+2024-09-11,ORD-10044,Nina D.,nina@example.com,Almere,Sumac,Single Spice,2.5,2.5,1,2.5,Wednesday,2024-09,37
+2024-07-01,ORD-10045,Omid S.,omid@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Monday,2024-07,27
+2024-08-26,ORD-10046,Nina D.,nina@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Monday,2024-08,35
+2024-05-26,ORD-10047,Sara J.,sara@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-05,21
+2024-05-18,ORD-10048,Layla A.,layla@example.com,The Hague,Za’atar,Spice Blends,4.81,4.09,2,8.18,Saturday,2024-05,20
+2024-10-15,ORD-10049,Farhad M.,farhad@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,3,10.2,Tuesday,2024-10,42
+2024-05-27,ORD-10050,Mohammad K.,mohammad@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Monday,2024-05,22
+2024-09-19,ORD-10051,Mohammad K.,mohammad@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,3,14.43,Thursday,2024-09,38
+2024-07-27,ORD-10052,Layla A.,layla@example.com,Almere,Baharat,Spice Blends,3.4,3.4,1,3.4,Saturday,2024-07,30
+2024-05-24,ORD-10053,Yasmin R.,yasmin@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,3.94,3,11.82,Friday,2024-05,21
+2024-07-07,ORD-10054,Mohammad K.,mohammad@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,2,6.8,Sunday,2024-07,27
+2024-05-03,ORD-10055,Sara J.,sara@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-05,18
+2024-09-27,ORD-10056,Farhad M.,farhad@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,4.68,1,4.68,Friday,2024-09,39
+2024-05-11,ORD-10057,Nina D.,nina@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-05,19
+2024-09-21,ORD-10058,Yasmin R.,yasmin@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-09,38
+2024-08-14,ORD-10059,Ali Reza,ali@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-08,33
+2024-10-19,ORD-10060,Layla A.,layla@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-10,42
+2024-08-06,ORD-10061,Ali Reza,ali@example.com,Haarlem,Sumac,Single Spice,2.5,1.88,1,1.88,Tuesday,2024-08,32
+2024-07-18,ORD-10062,Layla A.,layla@example.com,Eindhoven,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Thursday,2024-07,29
+2024-07-24,ORD-10063,Omid S.,omid@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,2,9.62,Wednesday,2024-07,30
+2024-08-11,ORD-10064,Farhad M.,farhad@example.com,The Hague,Shoarma kruiden,Spice Blends,4.38,3.72,1,3.72,Sunday,2024-08,32
+2024-09-26,ORD-10065,Omid S.,omid@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-09,39
+2024-07-20,ORD-10066,Yasmin R.,yasmin@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Saturday,2024-07,29
+2024-07-05,ORD-10067,Ali Reza,ali@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Friday,2024-07,27
+2024-10-23,ORD-10068,Layla A.,layla@example.com,The Hague,Cumin Seeds,Single Spice,5.51,4.68,2,9.36,Wednesday,2024-10,43
+2024-07-20,ORD-10069,Sara J.,sara@example.com,Almere,Baharat,Spice Blends,3.4,3.4,2,6.8,Saturday,2024-07,29
+2024-07-23,ORD-10070,Yasmin R.,yasmin@example.com,Almere,Baharat,Spice Blends,3.4,2.55,3,7.6499999999999995,Tuesday,2024-07,30
+2024-08-06,ORD-10071,Mohammad K.,mohammad@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Tuesday,2024-08,32
+2024-07-17,ORD-10072,Omid S.,omid@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Wednesday,2024-07,29
+2024-10-15,ORD-10073,Nina D.,nina@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-10,42
+2024-09-08,ORD-10074,Saeed T.,saeed@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Sunday,2024-09,36
+2024-10-10,ORD-10075,Hamed P.,hamed@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-10,41
+2024-10-20,ORD-10076,Omid S.,omid@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-10,42
+2024-08-30,ORD-10077,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,3,5.67,Friday,2024-08,35
+2024-09-25,ORD-10078,Layla A.,layla@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-09,39
+2024-10-15,ORD-10079,Ali Reza,ali@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,4.13,1,4.13,Tuesday,2024-10,42
+2024-09-20,ORD-10080,Layla A.,layla@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.42,3,4.26,Friday,2024-09,38
+2024-09-13,ORD-10081,Farhad M.,farhad@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,3,5.67,Friday,2024-09,37
+2024-09-07,ORD-10082,Yasmin R.,yasmin@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Saturday,2024-09,36
+2024-08-24,ORD-10083,Omid S.,omid@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,2,9.62,Saturday,2024-08,34
+2024-09-02,ORD-10084,Layla A.,layla@example.com,Almere,Turmeric,Single Spice,1.89,1.61,1,1.61,Monday,2024-09,36
+2024-07-09,ORD-10085,Nina D.,nina@example.com,The Hague,Baharat,Spice Blends,3.4,3.06,1,3.06,Tuesday,2024-07,28
+2024-08-07,ORD-10086,Mohammad K.,mohammad@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-08,32
+2024-09-16,ORD-10087,Saeed T.,saeed@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,3.29,2,6.58,Monday,2024-09,38
+2024-09-27,ORD-10088,Ali Reza,ali@example.com,Groningen,Turmeric,Single Spice,1.89,1.61,1,1.61,Friday,2024-09,39
+2024-08-08,ORD-10089,Yasmin R.,yasmin@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.42,2,2.84,Thursday,2024-08,32
+2024-05-08,ORD-10090,Yasmin R.,yasmin@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Wednesday,2024-05,19
+2024-06-02,ORD-10091,Hamed P.,hamed@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Sunday,2024-06,22
+2024-05-07,ORD-10092,Sara J.,sara@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Tuesday,2024-05,19
+2024-05-13,ORD-10093,Omid S.,omid@example.com,Groningen,Paprika Mild,Single Spice,4.55,3.87,1,3.87,Monday,2024-05,20
+2024-08-06,ORD-10094,Omid S.,omid@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,2,9.62,Tuesday,2024-08,32
+2024-05-05,ORD-10095,Farhad M.,farhad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Sunday,2024-05,18
+2024-05-11,ORD-10096,Ali Reza,ali@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,2,5.0,Saturday,2024-05,19
+2024-06-09,ORD-10097,Layla A.,layla@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-06,23
+2024-06-25,ORD-10098,Saeed T.,saeed@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Tuesday,2024-06,26
+2024-07-19,ORD-10099,Sara J.,sara@example.com,Amsterdam,Za’atar,Spice Blends,4.81,4.81,2,9.62,Friday,2024-07,29
+2024-08-10,ORD-10100,Layla A.,layla@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Saturday,2024-08,32
+2024-07-02,ORD-10101,Sara J.,sara@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Tuesday,2024-07,27
+2024-05-11,ORD-10102,Nina D.,nina@example.com,Groningen,Paprika Mild,Single Spice,4.55,3.87,1,3.87,Saturday,2024-05,19
+2024-08-16,ORD-10103,Saeed T.,saeed@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Friday,2024-08,33
+2024-08-26,ORD-10104,Mohammad K.,mohammad@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Monday,2024-08,35
+2024-07-09,ORD-10105,Hamed P.,hamed@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,3,5.67,Tuesday,2024-07,28
+2024-09-29,ORD-10106,Omid S.,omid@example.com,The Hague,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-09,39
+2024-07-11,ORD-10107,Saeed T.,saeed@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,3,5.67,Thursday,2024-07,28
+2024-08-06,ORD-10108,Nina D.,nina@example.com,Amsterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-08,32
+2024-09-02,ORD-10109,Layla A.,layla@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,2,9.62,Monday,2024-09,36
+2024-10-27,ORD-10110,Omid S.,omid@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-10,43
+2024-07-01,ORD-10111,Yasmin R.,yasmin@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,3,10.2,Monday,2024-07,27
+2024-08-30,ORD-10112,Saeed T.,saeed@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.94,2,7.88,Friday,2024-08,35
+2024-10-25,ORD-10113,Layla A.,layla@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Friday,2024-10,43
+2024-09-13,ORD-10114,Nina D.,nina@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,3,10.2,Friday,2024-09,37
+2024-08-25,ORD-10115,Omid S.,omid@example.com,Almere,Za’atar,Spice Blends,4.81,4.33,1,4.33,Sunday,2024-08,34
+2024-05-31,ORD-10116,Farhad M.,farhad@example.com,Utrecht,Sumac,Single Spice,2.5,1.88,1,1.88,Friday,2024-05,22
+2024-09-28,ORD-10117,Farhad M.,farhad@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-09,39
+2024-06-28,ORD-10118,Nina D.,nina@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.33,1,4.33,Friday,2024-06,26
+2024-05-12,ORD-10119,Ali Reza,ali@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Sunday,2024-05,19
+2024-05-27,ORD-10120,Ali Reza,ali@example.com,Almere,Turmeric,Single Spice,1.89,1.89,1,1.89,Monday,2024-05,22
+2024-06-17,ORD-10121,Ali Reza,ali@example.com,Almere,Turmeric,Single Spice,1.89,1.89,2,3.78,Monday,2024-06,25
+2024-09-03,ORD-10122,Sara J.,sara@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.33,1,2.33,Tuesday,2024-09,36
+2024-07-03,ORD-10123,Sara J.,sara@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Wednesday,2024-07,27
+2024-06-27,ORD-10124,Farhad M.,farhad@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-06,26
+2024-09-28,ORD-10125,Yasmin R.,yasmin@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Saturday,2024-09,39
+2024-05-26,ORD-10126,Layla A.,layla@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Sunday,2024-05,21
+2024-07-01,ORD-10127,Mohammad K.,mohammad@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.06,3,6.18,Monday,2024-07,27
+2024-09-30,ORD-10128,Saeed T.,saeed@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,3.72,3,11.16,Monday,2024-09,40
+2024-08-25,ORD-10129,Sara J.,sara@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,3,14.43,Sunday,2024-08,34
+2024-09-28,ORD-10130,Layla A.,layla@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Saturday,2024-09,39
+2024-06-08,ORD-10131,Omid S.,omid@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.37,2,2.74,Saturday,2024-06,23
+2024-09-23,ORD-10132,Omid S.,omid@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-09,39
+2024-10-27,ORD-10133,Yasmin R.,yasmin@example.com,Almere,Baharat,Spice Blends,3.4,3.4,2,6.8,Sunday,2024-10,43
+2024-05-21,ORD-10134,Hamed P.,hamed@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-05,21
+2024-07-04,ORD-10135,Ali Reza,ali@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,2,5.0,Thursday,2024-07,27
+2024-09-28,ORD-10136,Ali Reza,ali@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.47,2,2.94,Saturday,2024-09,39
+2024-09-10,ORD-10137,Saeed T.,saeed@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Tuesday,2024-09,37
+2024-10-10,ORD-10138,Saeed T.,saeed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-10,41
+2024-07-22,ORD-10139,Sara J.,sara@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Monday,2024-07,30
+2024-07-13,ORD-10140,Yasmin R.,yasmin@example.com,Amsterdam,Turmeric,Single Spice,1.89,1.61,1,1.61,Saturday,2024-07,28
+2024-05-30,ORD-10141,Yasmin R.,yasmin@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Thursday,2024-05,22
+2024-06-18,ORD-10142,Farhad M.,farhad@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Tuesday,2024-06,25
+2024-08-22,ORD-10143,Ali Reza,ali@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-08,34
+2024-08-21,ORD-10144,Saeed T.,saeed@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Wednesday,2024-08,34
+2024-07-01,ORD-10145,Mohammad K.,mohammad@example.com,Almere,Baharat,Spice Blends,3.4,2.55,1,2.55,Monday,2024-07,27
+2024-06-27,ORD-10146,Sara J.,sara@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-06,26
+2024-09-05,ORD-10147,Omid S.,omid@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Thursday,2024-09,36
+2024-07-02,ORD-10148,Saeed T.,saeed@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,4.96,1,4.96,Tuesday,2024-07,27
+2024-07-10,ORD-10149,Yasmin R.,yasmin@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,1,3.4,Wednesday,2024-07,28
+2024-07-12,ORD-10150,Omid S.,omid@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-07,28
+2024-07-28,ORD-10151,Nina D.,nina@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-07,30
+2024-10-26,ORD-10152,Layla A.,layla@example.com,Groningen,Sumac,Single Spice,2.5,2.5,2,5.0,Saturday,2024-10,43
+2024-05-12,ORD-10153,Nina D.,nina@example.com,Haarlem,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Sunday,2024-05,19
+2024-10-14,ORD-10154,Mohammad K.,mohammad@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.72,1,3.72,Monday,2024-10,42
+2024-08-21,ORD-10155,Sara J.,sara@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Wednesday,2024-08,34
+2024-10-15,ORD-10156,Mohammad K.,mohammad@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-10,42
+2024-07-26,ORD-10157,Hamed P.,hamed@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Friday,2024-07,30
+2024-09-14,ORD-10158,Yasmin R.,yasmin@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,1,1.89,Saturday,2024-09,37
+2024-10-06,ORD-10159,Sara J.,sara@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,3,14.43,Sunday,2024-10,40
+2024-05-24,ORD-10160,Yasmin R.,yasmin@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Friday,2024-05,21
+2024-07-16,ORD-10161,Ali Reza,ali@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Tuesday,2024-07,29
+2024-07-31,ORD-10162,Nina D.,nina@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Wednesday,2024-07,31
+2024-10-22,ORD-10163,Mohammad K.,mohammad@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Tuesday,2024-10,43
+2024-10-22,ORD-10164,Layla A.,layla@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.22,3,3.66,Tuesday,2024-10,43
+2024-07-05,ORD-10165,Saeed T.,saeed@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Friday,2024-07,27
+2024-07-13,ORD-10166,Farhad M.,farhad@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-07,28
+2024-09-28,ORD-10167,Omid S.,omid@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-09,39
+2024-06-20,ORD-10168,Yasmin R.,yasmin@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.37,2,2.74,Thursday,2024-06,25
+2024-07-15,ORD-10169,Omid S.,omid@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Monday,2024-07,29
+2024-10-23,ORD-10170,Ali Reza,ali@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,1,4.81,Wednesday,2024-10,43
+2024-10-03,ORD-10171,Nina D.,nina@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,3,7.5,Thursday,2024-10,40
+2024-10-16,ORD-10172,Mohammad K.,mohammad@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Wednesday,2024-10,42
+2024-05-09,ORD-10173,Hamed P.,hamed@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.33,1,2.33,Thursday,2024-05,19
+2024-08-15,ORD-10174,Mohammad K.,mohammad@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Thursday,2024-08,33
+2024-09-13,ORD-10175,Farhad M.,farhad@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-09,37
+2024-07-15,ORD-10176,Nina D.,nina@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Monday,2024-07,29
+2024-06-27,ORD-10177,Yasmin R.,yasmin@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-06,26
+2024-07-07,ORD-10178,Farhad M.,farhad@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,3,5.67,Sunday,2024-07,27
+2024-10-20,ORD-10179,Omid S.,omid@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.09,2,8.18,Sunday,2024-10,42
+2024-05-07,ORD-10180,Hamed P.,hamed@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Tuesday,2024-05,19
+2024-08-27,ORD-10181,Omid S.,omid@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Tuesday,2024-08,35
+2024-09-04,ORD-10182,Sara J.,sara@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Wednesday,2024-09,36
+2024-08-08,ORD-10183,Saeed T.,saeed@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,3,10.2,Thursday,2024-08,32
+2024-06-09,ORD-10184,Yasmin R.,yasmin@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-06,23
+2024-05-09,ORD-10185,Nina D.,nina@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-05,19
+2024-08-01,ORD-10186,Sara J.,sara@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,3,10.2,Thursday,2024-08,31
+2024-07-31,ORD-10187,Ali Reza,ali@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,2,9.62,Wednesday,2024-07,31
+2024-05-24,ORD-10188,Layla A.,layla@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Friday,2024-05,21
+2024-06-02,ORD-10189,Hamed P.,hamed@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Sunday,2024-06,22
+2024-06-23,ORD-10190,Hamed P.,hamed@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-06,25
+2024-09-30,ORD-10191,Ali Reza,ali@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-09,40
+2024-07-04,ORD-10192,Mohammad K.,mohammad@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,3.72,1,3.72,Thursday,2024-07,27
+2024-09-28,ORD-10193,Nina D.,nina@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-09,39
+2024-08-16,ORD-10194,Farhad M.,farhad@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Friday,2024-08,33
+2024-09-09,ORD-10195,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Monday,2024-09,37
+2024-05-12,ORD-10196,Farhad M.,farhad@example.com,Almere,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-05,19
+2024-05-16,ORD-10197,Saeed T.,saeed@example.com,Groningen,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Thursday,2024-05,20
+2024-08-22,ORD-10198,Sara J.,sara@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-08,34
+2024-06-02,ORD-10199,Omid S.,omid@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-06,22
+2024-07-15,ORD-10200,Saeed T.,saeed@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-07,29
+2024-10-15,ORD-10201,Farhad M.,farhad@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Tuesday,2024-10,42
+2024-08-14,ORD-10202,Nina D.,nina@example.com,Haarlem,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Wednesday,2024-08,33
+2024-07-20,ORD-10203,Yasmin R.,yasmin@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-07,29
+2024-10-23,ORD-10204,Saeed T.,saeed@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-10,43
+2024-08-19,ORD-10205,Sara J.,sara@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-08,34
+2024-09-21,ORD-10206,Farhad M.,farhad@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Saturday,2024-09,38
+2024-08-17,ORD-10207,Ali Reza,ali@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Saturday,2024-08,33
+2024-09-25,ORD-10208,Farhad M.,farhad@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Wednesday,2024-09,39
+2024-05-28,ORD-10209,Nina D.,nina@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Tuesday,2024-05,22
+2024-06-27,ORD-10210,Yasmin R.,yasmin@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Thursday,2024-06,26
+2024-07-08,ORD-10211,Ali Reza,ali@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,1,4.81,Monday,2024-07,28
+2024-07-26,ORD-10212,Nina D.,nina@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-07,30
+2024-10-16,ORD-10213,Yasmin R.,yasmin@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Wednesday,2024-10,42
+2024-05-24,ORD-10214,Farhad M.,farhad@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Friday,2024-05,21
+2024-06-10,ORD-10215,Nina D.,nina@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Monday,2024-06,24
+2024-09-30,ORD-10216,Sara J.,sara@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Monday,2024-09,40
+2024-05-21,ORD-10217,Omid S.,omid@example.com,Haarlem,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-05,21
+2024-08-15,ORD-10218,Omid S.,omid@example.com,Eindhoven,Baharat,Spice Blends,3.4,2.55,1,2.55,Thursday,2024-08,33
+2024-07-12,ORD-10219,Hamed P.,hamed@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,1,3.4,Friday,2024-07,28
+2024-06-26,ORD-10220,Yasmin R.,yasmin@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,3.94,1,3.94,Wednesday,2024-06,26
+2024-07-05,ORD-10221,Omid S.,omid@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.21,1,1.21,Friday,2024-07,27
+2024-06-03,ORD-10222,Yasmin R.,yasmin@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,3,10.2,Monday,2024-06,23
+2024-07-30,ORD-10223,Sara J.,sara@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Tuesday,2024-07,31
+2024-05-20,ORD-10224,Nina D.,nina@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Monday,2024-05,21
+2024-08-15,ORD-10225,Omid S.,omid@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,4.68,1,4.68,Thursday,2024-08,33
+2024-10-06,ORD-10226,Saeed T.,saeed@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-10,40
+2024-07-02,ORD-10227,Yasmin R.,yasmin@example.com,Groningen,Baharat,Spice Blends,3.4,2.89,3,8.67,Tuesday,2024-07,27
+2024-07-26,ORD-10228,Layla A.,layla@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-07,30
+2024-09-08,ORD-10229,Layla A.,layla@example.com,The Hague,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Sunday,2024-09,36
+2024-06-07,ORD-10230,Layla A.,layla@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-06,23
+2024-10-02,ORD-10231,Mohammad K.,mohammad@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Wednesday,2024-10,40
+2024-09-04,ORD-10232,Saeed T.,saeed@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Wednesday,2024-09,36
+2024-07-22,ORD-10233,Nina D.,nina@example.com,Utrecht,Turmeric,Single Spice,1.89,1.42,3,4.26,Monday,2024-07,30
+2024-07-17,ORD-10234,Omid S.,omid@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Wednesday,2024-07,29
+2024-08-27,ORD-10235,Saeed T.,saeed@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Tuesday,2024-08,35
+2024-05-20,ORD-10236,Sara J.,sara@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,3,5.67,Monday,2024-05,21
+2024-05-11,ORD-10237,Saeed T.,saeed@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-05,19
+2024-06-08,ORD-10238,Ali Reza,ali@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-06,23
+2024-05-22,ORD-10239,Farhad M.,farhad@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,3.29,2,6.58,Wednesday,2024-05,21
+2024-09-12,ORD-10240,Farhad M.,farhad@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-09,37
+2024-08-08,ORD-10241,Yasmin R.,yasmin@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.39,1,1.39,Thursday,2024-08,32
+2024-07-24,ORD-10242,Sara J.,sara@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,3,14.43,Wednesday,2024-07,30
+2024-10-02,ORD-10243,Mohammad K.,mohammad@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-10,40
+2024-07-29,ORD-10244,Omid S.,omid@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Monday,2024-07,31
+2024-07-19,ORD-10245,Farhad M.,farhad@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Friday,2024-07,29
+2024-10-27,ORD-10246,Farhad M.,farhad@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-10,43
+2024-08-01,ORD-10247,Omid S.,omid@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,2,5.0,Thursday,2024-08,31
+2024-06-19,ORD-10248,Layla A.,layla@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Wednesday,2024-06,25
+2024-09-16,ORD-10249,Farhad M.,farhad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Monday,2024-09,38
+2024-06-03,ORD-10250,Hamed P.,hamed@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.47,3,7.41,Monday,2024-06,23
+2024-08-21,ORD-10251,Ali Reza,ali@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Wednesday,2024-08,34
+2024-08-22,ORD-10252,Hamed P.,hamed@example.com,Almere,Turmeric,Single Spice,1.89,1.7,1,1.7,Thursday,2024-08,34
+2024-08-29,ORD-10253,Layla A.,layla@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Thursday,2024-08,35
+2024-07-12,ORD-10254,Yasmin R.,yasmin@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-07,28
+2024-06-05,ORD-10255,Omid S.,omid@example.com,Amsterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Wednesday,2024-06,23
+2024-05-27,ORD-10256,Farhad M.,farhad@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.33,1,4.33,Monday,2024-05,22
+2024-08-24,ORD-10257,Farhad M.,farhad@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,4.96,2,9.92,Saturday,2024-08,34
+2024-07-29,ORD-10258,Ali Reza,ali@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Monday,2024-07,31
+2024-06-30,ORD-10259,Yasmin R.,yasmin@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,3.87,1,3.87,Sunday,2024-06,26
+2024-10-14,ORD-10260,Nina D.,nina@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.06,3,6.18,Monday,2024-10,42
+2024-06-05,ORD-10261,Saeed T.,saeed@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Wednesday,2024-06,23
+2024-07-05,ORD-10262,Layla A.,layla@example.com,Utrecht,Baharat,Spice Blends,3.4,3.4,2,6.8,Friday,2024-07,27
+2024-09-13,ORD-10263,Yasmin R.,yasmin@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,1,4.81,Friday,2024-09,37
+2024-07-01,ORD-10264,Yasmin R.,yasmin@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.21,2,2.42,Monday,2024-07,27
+2024-09-15,ORD-10265,Ali Reza,ali@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Sunday,2024-09,37
+2024-10-05,ORD-10266,Nina D.,nina@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Saturday,2024-10,40
+2024-10-19,ORD-10267,Sara J.,sara@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Saturday,2024-10,42
+2024-09-07,ORD-10268,Farhad M.,farhad@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Saturday,2024-09,36
+2024-10-10,ORD-10269,Yasmin R.,yasmin@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-10,41
+2024-05-18,ORD-10270,Nina D.,nina@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Saturday,2024-05,20
+2024-07-25,ORD-10271,Mohammad K.,mohammad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Thursday,2024-07,30
+2024-06-14,ORD-10272,Saeed T.,saeed@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-06,24
+2024-08-26,ORD-10273,Ali Reza,ali@example.com,Almere,Sumac,Single Spice,2.5,2.25,1,2.25,Monday,2024-08,35
+2024-07-20,ORD-10274,Omid S.,omid@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,1,3.4,Saturday,2024-07,29
+2024-10-13,ORD-10275,Layla A.,layla@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Sunday,2024-10,41
+2024-10-15,ORD-10276,Nina D.,nina@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Tuesday,2024-10,42
+2024-08-11,ORD-10277,Saeed T.,saeed@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Sunday,2024-08,32
+2024-10-25,ORD-10278,Saeed T.,saeed@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,1,3.4,Friday,2024-10,43
+2024-08-17,ORD-10279,Sara J.,sara@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Saturday,2024-08,33
+2024-09-17,ORD-10280,Omid S.,omid@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.37,1,1.37,Tuesday,2024-09,38
+2024-08-23,ORD-10281,Hamed P.,hamed@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-08,34
+2024-08-23,ORD-10282,Ali Reza,ali@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Friday,2024-08,34
+2024-10-11,ORD-10283,Ali Reza,ali@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Friday,2024-10,41
+2024-10-21,ORD-10284,Mohammad K.,mohammad@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Monday,2024-10,43
+2024-08-21,ORD-10285,Ali Reza,ali@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.37,1,1.37,Wednesday,2024-08,34
+2024-08-07,ORD-10286,Hamed P.,hamed@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.22,1,1.22,Wednesday,2024-08,32
+2024-08-04,ORD-10287,Saeed T.,saeed@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.39,2,2.78,Sunday,2024-08,31
+2024-07-20,ORD-10288,Omid S.,omid@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.45,2,2.9,Saturday,2024-07,29
+2024-09-10,ORD-10289,Yasmin R.,yasmin@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,3,14.43,Tuesday,2024-09,37
+2024-08-23,ORD-10290,Layla A.,layla@example.com,Almere,Turmeric,Single Spice,1.89,1.7,1,1.7,Friday,2024-08,34
+2024-08-24,ORD-10291,Mohammad K.,mohammad@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-08,34
+2024-10-18,ORD-10292,Nina D.,nina@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Friday,2024-10,42
+2024-06-10,ORD-10293,Mohammad K.,mohammad@example.com,The Hague,Baharat,Spice Blends,3.4,3.06,1,3.06,Monday,2024-06,24
+2024-06-30,ORD-10294,Saeed T.,saeed@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Sunday,2024-06,26
+2024-08-28,ORD-10295,Farhad M.,farhad@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Wednesday,2024-08,35
+2024-07-19,ORD-10296,Yasmin R.,yasmin@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,2,6.8,Friday,2024-07,29
+2024-09-25,ORD-10297,Sara J.,sara@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-09,39
+2024-08-28,ORD-10298,Farhad M.,farhad@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Wednesday,2024-08,35
+2024-10-11,ORD-10299,Hamed P.,hamed@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-10,41
+2024-06-01,ORD-10300,Farhad M.,farhad@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.09,3,12.27,Saturday,2024-06,22
+2024-06-27,ORD-10301,Nina D.,nina@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Thursday,2024-06,26
+2024-09-19,ORD-10302,Omid S.,omid@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-09,38
+2024-09-06,ORD-10303,Mohammad K.,mohammad@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Friday,2024-09,36
+2024-10-02,ORD-10304,Nina D.,nina@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,3.72,3,11.16,Wednesday,2024-10,40
+2024-06-23,ORD-10305,Hamed P.,hamed@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Sunday,2024-06,25
+2024-10-08,ORD-10306,Farhad M.,farhad@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,3,14.43,Tuesday,2024-10,41
+2024-08-12,ORD-10307,Omid S.,omid@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-08,33
+2024-08-21,ORD-10308,Yasmin R.,yasmin@example.com,Haarlem,Turmeric,Single Spice,1.89,1.7,1,1.7,Wednesday,2024-08,34
+2024-07-21,ORD-10309,Nina D.,nina@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Sunday,2024-07,29
+2024-09-21,ORD-10310,Sara J.,sara@example.com,The Hague,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-09,38
+2024-08-24,ORD-10311,Layla A.,layla@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.21,2,2.42,Saturday,2024-08,34
+2024-08-16,ORD-10312,Layla A.,layla@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Friday,2024-08,33
+2024-07-20,ORD-10313,Layla A.,layla@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,2,3.78,Saturday,2024-07,29
+2024-09-05,ORD-10314,Omid S.,omid@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.29,2,6.58,Thursday,2024-09,36
+2024-08-26,ORD-10315,Layla A.,layla@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Monday,2024-08,35
+2024-07-12,ORD-10316,Saeed T.,saeed@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,1,4.81,Friday,2024-07,28
+2024-08-19,ORD-10317,Mohammad K.,mohammad@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-08,34
+2024-05-12,ORD-10318,Yasmin R.,yasmin@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Sunday,2024-05,19
+2024-09-19,ORD-10319,Omid S.,omid@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Thursday,2024-09,38
+2024-07-11,ORD-10320,Hamed P.,hamed@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Thursday,2024-07,28
+2024-08-04,ORD-10321,Nina D.,nina@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Sunday,2024-08,31
+2024-05-11,ORD-10322,Ali Reza,ali@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Saturday,2024-05,19
+2024-09-10,ORD-10323,Saeed T.,saeed@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Tuesday,2024-09,37
+2024-07-23,ORD-10324,Hamed P.,hamed@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Tuesday,2024-07,30
+2024-07-16,ORD-10325,Hamed P.,hamed@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-07,29
+2024-09-03,ORD-10326,Hamed P.,hamed@example.com,Almere,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-09,36
+2024-07-24,ORD-10327,Sara J.,sara@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Wednesday,2024-07,30
+2024-10-24,ORD-10328,Ali Reza,ali@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,2,9.62,Thursday,2024-10,43
+2024-09-25,ORD-10329,Layla A.,layla@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Wednesday,2024-09,39
+2024-10-09,ORD-10330,Hamed P.,hamed@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Wednesday,2024-10,41
+2024-05-09,ORD-10331,Hamed P.,hamed@example.com,Rotterdam,Sumac,Single Spice,2.5,2.12,2,4.24,Thursday,2024-05,19
+2024-06-08,ORD-10332,Yasmin R.,yasmin@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Saturday,2024-06,23
+2024-08-29,ORD-10333,Ali Reza,ali@example.com,Utrecht,Baharat,Spice Blends,3.4,2.89,3,8.67,Thursday,2024-08,35
+2024-08-31,ORD-10334,Farhad M.,farhad@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-08,35
+2024-09-14,ORD-10335,Nina D.,nina@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-09,37
+2024-07-03,ORD-10336,Omid S.,omid@example.com,Almere,Sumac,Single Spice,2.5,2.5,1,2.5,Wednesday,2024-07,27
+2024-07-13,ORD-10337,Layla A.,layla@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-07,28
+2024-07-10,ORD-10338,Omid S.,omid@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Wednesday,2024-07,28
+2024-08-10,ORD-10339,Nina D.,nina@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-08,32
+2024-08-22,ORD-10340,Omid S.,omid@example.com,Haarlem,Sumac,Single Spice,2.5,2.12,2,4.24,Thursday,2024-08,34
+2024-10-26,ORD-10341,Omid S.,omid@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Saturday,2024-10,43
+2024-07-01,ORD-10342,Layla A.,layla@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.06,1,3.06,Monday,2024-07,27
+2024-05-26,ORD-10343,Yasmin R.,yasmin@example.com,The Hague,Turmeric,Single Spice,1.89,1.7,1,1.7,Sunday,2024-05,21
+2024-09-18,ORD-10344,Mohammad K.,mohammad@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-09,38
+2024-07-13,ORD-10345,Nina D.,nina@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-07,28
+2024-10-14,ORD-10346,Hamed P.,hamed@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,1,3.4,Monday,2024-10,42
+2024-06-14,ORD-10347,Yasmin R.,yasmin@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Friday,2024-06,24
+2024-09-04,ORD-10348,Mohammad K.,mohammad@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Wednesday,2024-09,36
+2024-07-12,ORD-10349,Saeed T.,saeed@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-07,28
+2024-07-09,ORD-10350,Layla A.,layla@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,3.41,3,10.23,Tuesday,2024-07,28
+2024-07-05,ORD-10351,Mohammad K.,mohammad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Friday,2024-07,27
+2024-10-20,ORD-10352,Layla A.,layla@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Sunday,2024-10,42
+2024-08-18,ORD-10353,Farhad M.,farhad@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-08,33
+2024-06-17,ORD-10354,Mohammad K.,mohammad@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-06,25
+2024-07-06,ORD-10355,Yasmin R.,yasmin@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,1,1.89,Saturday,2024-07,27
+2024-07-17,ORD-10356,Hamed P.,hamed@example.com,Amsterdam,Za’atar,Spice Blends,4.81,4.81,3,14.43,Wednesday,2024-07,29
+2024-06-30,ORD-10357,Ali Reza,ali@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-06,26
+2024-10-23,ORD-10358,Farhad M.,farhad@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-10,43
+2024-08-03,ORD-10359,Hamed P.,hamed@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,2,5.0,Saturday,2024-08,31
+2024-06-09,ORD-10360,Saeed T.,saeed@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-06,23
+2024-09-15,ORD-10361,Layla A.,layla@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Sunday,2024-09,37
+2024-09-12,ORD-10362,Saeed T.,saeed@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-09,37
+2024-05-16,ORD-10363,Farhad M.,farhad@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Thursday,2024-05,20
+2024-07-23,ORD-10364,Farhad M.,farhad@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Tuesday,2024-07,30
+2024-09-27,ORD-10365,Saeed T.,saeed@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Friday,2024-09,39
+2024-08-25,ORD-10366,Mohammad K.,mohammad@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-08,34
+2024-08-27,ORD-10367,Omid S.,omid@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Tuesday,2024-08,35
+2024-06-25,ORD-10368,Hamed P.,hamed@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Tuesday,2024-06,26
+2024-05-17,ORD-10369,Farhad M.,farhad@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Friday,2024-05,20
+2024-05-09,ORD-10370,Omid S.,omid@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Thursday,2024-05,19
+2024-10-13,ORD-10371,Yasmin R.,yasmin@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-10,41
+2024-08-05,ORD-10372,Sara J.,sara@example.com,Utrecht,Paprika Mild,Single Spice,4.55,3.41,2,6.82,Monday,2024-08,32
+2024-06-02,ORD-10373,Layla A.,layla@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Sunday,2024-06,22
+2024-10-20,ORD-10374,Farhad M.,farhad@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-10,42
+2024-07-03,ORD-10375,Saeed T.,saeed@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Wednesday,2024-07,27
+2024-05-29,ORD-10376,Ali Reza,ali@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Wednesday,2024-05,22
+2024-07-01,ORD-10377,Layla A.,layla@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Monday,2024-07,27
+2024-10-01,ORD-10378,Ali Reza,ali@example.com,Eindhoven,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Tuesday,2024-10,40
+2024-09-16,ORD-10379,Layla A.,layla@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Monday,2024-09,38
+2024-06-29,ORD-10380,Hamed P.,hamed@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Saturday,2024-06,26
+2024-07-22,ORD-10381,Layla A.,layla@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-07,30
+2024-06-26,ORD-10382,Yasmin R.,yasmin@example.com,Almere,Za’atar,Spice Blends,4.81,4.33,3,12.99,Wednesday,2024-06,26
+2024-10-21,ORD-10383,Yasmin R.,yasmin@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Monday,2024-10,43
+2024-10-19,ORD-10384,Yasmin R.,yasmin@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Saturday,2024-10,42
+2024-08-05,ORD-10385,Mohammad K.,mohammad@example.com,Haarlem,Sumac,Single Spice,2.5,2.5,1,2.5,Monday,2024-08,32
+2024-06-06,ORD-10386,Saeed T.,saeed@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,2,6.8,Thursday,2024-06,23
+2024-09-20,ORD-10387,Farhad M.,farhad@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,4.96,1,4.96,Friday,2024-09,38
+2024-10-13,ORD-10388,Sara J.,sara@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.09,1,4.09,Sunday,2024-10,41
+2024-07-08,ORD-10389,Yasmin R.,yasmin@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.45,2,2.9,Monday,2024-07,28
+2024-06-23,ORD-10390,Nina D.,nina@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,3.94,3,11.82,Sunday,2024-06,25
+2024-05-31,ORD-10391,Saeed T.,saeed@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Friday,2024-05,22
+2024-07-01,ORD-10392,Farhad M.,farhad@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,2,9.62,Monday,2024-07,27
+2024-10-14,ORD-10393,Nina D.,nina@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,2,9.62,Monday,2024-10,42
+2024-08-28,ORD-10394,Sara J.,sara@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Wednesday,2024-08,35
+2024-07-20,ORD-10395,Yasmin R.,yasmin@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Saturday,2024-07,29
+2024-06-07,ORD-10396,Ali Reza,ali@example.com,Almere,Baharat,Spice Blends,3.4,3.4,2,6.8,Friday,2024-06,23
+2024-08-15,ORD-10397,Omid S.,omid@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,2,5.0,Thursday,2024-08,33
+2024-09-23,ORD-10398,Layla A.,layla@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,3,10.2,Monday,2024-09,39
+2024-07-26,ORD-10399,Omid S.,omid@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,3,5.67,Friday,2024-07,30
+2024-07-30,ORD-10400,Mohammad K.,mohammad@example.com,Utrecht,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-07,31
+2024-10-12,ORD-10401,Ali Reza,ali@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Saturday,2024-10,41
+2024-05-13,ORD-10402,Ali Reza,ali@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Monday,2024-05,20
+2024-05-18,ORD-10403,Mohammad K.,mohammad@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-05,20
+2024-05-16,ORD-10404,Hamed P.,hamed@example.com,Haarlem,Turmeric,Single Spice,1.89,1.42,1,1.42,Thursday,2024-05,20
+2024-05-05,ORD-10405,Farhad M.,farhad@example.com,Almere,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-05,18
+2024-09-06,ORD-10406,Yasmin R.,yasmin@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Friday,2024-09,36
+2024-06-08,ORD-10407,Layla A.,layla@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Saturday,2024-06,23
+2024-07-08,ORD-10408,Yasmin R.,yasmin@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Monday,2024-07,28
+2024-09-22,ORD-10409,Layla A.,layla@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Sunday,2024-09,38
+2024-10-15,ORD-10410,Ali Reza,ali@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-10,42
+2024-08-30,ORD-10411,Ali Reza,ali@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.06,3,6.18,Friday,2024-08,35
+2024-07-24,ORD-10412,Hamed P.,hamed@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Wednesday,2024-07,30
+2024-06-24,ORD-10413,Hamed P.,hamed@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,3,14.43,Monday,2024-06,26
+2024-07-11,ORD-10414,Farhad M.,farhad@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Thursday,2024-07,28
+2024-05-05,ORD-10415,Layla A.,layla@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-05,18
+2024-06-11,ORD-10416,Hamed P.,hamed@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Tuesday,2024-06,24
+2024-10-21,ORD-10417,Farhad M.,farhad@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Monday,2024-10,43
+2024-10-24,ORD-10418,Sara J.,sara@example.com,The Hague,Shoarma kruiden,Spice Blends,4.38,3.94,1,3.94,Thursday,2024-10,43
+2024-07-27,ORD-10419,Hamed P.,hamed@example.com,Groningen,Paprika Mild,Single Spice,4.55,3.87,2,7.74,Saturday,2024-07,30
+2024-09-03,ORD-10420,Layla A.,layla@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-09,36
+2024-06-17,ORD-10421,Hamed P.,hamed@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-06,25
+2024-07-03,ORD-10422,Sara J.,sara@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.33,3,12.99,Wednesday,2024-07,27
+2024-08-08,ORD-10423,Nina D.,nina@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.37,2,2.74,Thursday,2024-08,32
+2024-08-01,ORD-10424,Omid S.,omid@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Thursday,2024-08,31
+2024-09-20,ORD-10425,Farhad M.,farhad@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.37,2,2.74,Friday,2024-09,38
+2024-05-24,ORD-10426,Hamed P.,hamed@example.com,The Hague,Cumin Seeds,Single Spice,5.51,4.13,2,8.26,Friday,2024-05,21
+2024-05-22,ORD-10427,Farhad M.,farhad@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Wednesday,2024-05,21
+2024-08-06,ORD-10428,Mohammad K.,mohammad@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,2,9.62,Tuesday,2024-08,32
+2024-06-07,ORD-10429,Sara J.,sara@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Friday,2024-06,23
+2024-09-01,ORD-10430,Sara J.,sara@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,3,14.43,Sunday,2024-09,35
+2024-10-08,ORD-10431,Saeed T.,saeed@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.61,1,1.61,Tuesday,2024-10,41
+2024-08-10,ORD-10432,Nina D.,nina@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-08,32
+2024-10-14,ORD-10433,Hamed P.,hamed@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,3,14.43,Monday,2024-10,42
+2024-06-21,ORD-10434,Saeed T.,saeed@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Friday,2024-06,25
+2024-07-14,ORD-10435,Saeed T.,saeed@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Sunday,2024-07,28
+2024-08-02,ORD-10436,Sara J.,sara@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Friday,2024-08,31
+2024-10-22,ORD-10437,Farhad M.,farhad@example.com,Amsterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-10,43
+2024-08-21,ORD-10438,Omid S.,omid@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Wednesday,2024-08,34
+2024-10-10,ORD-10439,Omid S.,omid@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,3,14.43,Thursday,2024-10,41
+2024-08-17,ORD-10440,Yasmin R.,yasmin@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Saturday,2024-08,33
+2024-09-27,ORD-10441,Yasmin R.,yasmin@example.com,Groningen,Baharat,Spice Blends,3.4,2.89,3,8.67,Friday,2024-09,39
+2024-09-15,ORD-10442,Hamed P.,hamed@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Sunday,2024-09,37
+2024-10-18,ORD-10443,Nina D.,nina@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.22,1,1.22,Friday,2024-10,42
+2024-08-19,ORD-10444,Sara J.,sara@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Monday,2024-08,34
+2024-09-10,ORD-10445,Farhad M.,farhad@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,2,3.78,Tuesday,2024-09,37
+2024-10-21,ORD-10446,Hamed P.,hamed@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Monday,2024-10,43
+2024-05-27,ORD-10447,Omid S.,omid@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.45,1,1.45,Monday,2024-05,22
+2024-07-19,ORD-10448,Nina D.,nina@example.com,Haarlem,Sumac,Single Spice,2.5,2.5,1,2.5,Friday,2024-07,29
+2024-08-30,ORD-10449,Sara J.,sara@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,1,1.89,Friday,2024-08,35
+2024-05-12,ORD-10450,Sara J.,sara@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Sunday,2024-05,19
+2024-06-12,ORD-10451,Layla A.,layla@example.com,Utrecht,Baharat,Spice Blends,3.4,2.55,2,5.1,Wednesday,2024-06,24
+2024-06-29,ORD-10452,Yasmin R.,yasmin@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Saturday,2024-06,26
+2024-08-10,ORD-10453,Ali Reza,ali@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,2,3.78,Saturday,2024-08,32
+2024-05-02,ORD-10454,Layla A.,layla@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-05,18
+2024-09-25,ORD-10455,Sara J.,sara@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-09,39
+2024-05-30,ORD-10456,Omid S.,omid@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,1,3.4,Thursday,2024-05,22
+2024-09-30,ORD-10457,Yasmin R.,yasmin@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.39,2,2.78,Monday,2024-09,40
+2024-10-06,ORD-10458,Mohammad K.,mohammad@example.com,Almere,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Sunday,2024-10,40
+2024-06-04,ORD-10459,Nina D.,nina@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Tuesday,2024-06,23
+2024-08-04,ORD-10460,Mohammad K.,mohammad@example.com,Groningen,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-08,31
+2024-08-07,ORD-10461,Yasmin R.,yasmin@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,3,5.67,Wednesday,2024-08,32
+2024-10-13,ORD-10462,Mohammad K.,mohammad@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-10,41
+2024-07-20,ORD-10463,Saeed T.,saeed@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-07,29
+2024-06-04,ORD-10464,Layla A.,layla@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-06,23
+2024-08-13,ORD-10465,Saeed T.,saeed@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Tuesday,2024-08,33
+2024-09-22,ORD-10466,Ali Reza,ali@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.33,2,8.66,Sunday,2024-09,38
+2024-07-13,ORD-10467,Mohammad K.,mohammad@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Saturday,2024-07,28
+2024-09-18,ORD-10468,Farhad M.,farhad@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.39,2,2.78,Wednesday,2024-09,38
+2024-05-11,ORD-10469,Saeed T.,saeed@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,4.96,1,4.96,Saturday,2024-05,19
+2024-05-09,ORD-10470,Saeed T.,saeed@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-05,19
+2024-08-21,ORD-10471,Sara J.,sara@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,2,5.0,Wednesday,2024-08,34
+2024-10-24,ORD-10472,Nina D.,nina@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Thursday,2024-10,43
+2024-06-22,ORD-10473,Ali Reza,ali@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,2,6.8,Saturday,2024-06,25
+2024-06-13,ORD-10474,Nina D.,nina@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,2,9.62,Thursday,2024-06,24
+2024-10-21,ORD-10475,Sara J.,sara@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Monday,2024-10,43
+2024-10-15,ORD-10476,Mohammad K.,mohammad@example.com,Utrecht,Sumac,Single Spice,2.5,2.12,1,2.12,Tuesday,2024-10,42
+2024-10-21,ORD-10477,Yasmin R.,yasmin@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Monday,2024-10,43
+2024-10-08,ORD-10478,Yasmin R.,yasmin@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,2,3.78,Tuesday,2024-10,41
+2024-09-09,ORD-10479,Omid S.,omid@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,1,1.89,Monday,2024-09,37
+2024-09-26,ORD-10480,Ali Reza,ali@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,3,5.67,Thursday,2024-09,39
+2024-07-31,ORD-10481,Sara J.,sara@example.com,Groningen,Sumac,Single Spice,2.5,2.5,1,2.5,Wednesday,2024-07,31
+2024-09-04,ORD-10482,Omid S.,omid@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,2,9.62,Wednesday,2024-09,36
+2024-06-03,ORD-10483,Hamed P.,hamed@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-06,23
+2024-05-12,ORD-10484,Sara J.,sara@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.94,2,7.88,Sunday,2024-05,19
+2024-08-25,ORD-10485,Ali Reza,ali@example.com,Groningen,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-08,34
+2024-10-14,ORD-10486,Omid S.,omid@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.09,1,4.09,Monday,2024-10,42
+2024-05-22,ORD-10487,Nina D.,nina@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Wednesday,2024-05,21
+2024-10-27,ORD-10488,Layla A.,layla@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-10,43
+2024-06-24,ORD-10489,Saeed T.,saeed@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-06,26
+2024-10-22,ORD-10490,Saeed T.,saeed@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Tuesday,2024-10,43
+2024-08-17,ORD-10491,Mohammad K.,mohammad@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Saturday,2024-08,33
+2024-05-27,ORD-10492,Sara J.,sara@example.com,The Hague,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-05,22
+2024-08-06,ORD-10493,Mohammad K.,mohammad@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Tuesday,2024-08,32
+2024-10-04,ORD-10494,Mohammad K.,mohammad@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Friday,2024-10,40
+2024-06-08,ORD-10495,Yasmin R.,yasmin@example.com,Haarlem,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-06,23
+2024-06-01,ORD-10496,Hamed P.,hamed@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Saturday,2024-06,22
+2024-06-05,ORD-10497,Layla A.,layla@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.37,3,4.11,Wednesday,2024-06,23
+2024-05-07,ORD-10498,Omid S.,omid@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,1,3.4,Tuesday,2024-05,19
+2024-08-09,ORD-10499,Omid S.,omid@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Friday,2024-08,32
+2024-07-01,ORD-10500,Saeed T.,saeed@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Monday,2024-07,27
+2024-08-01,ORD-10501,Nina D.,nina@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Thursday,2024-08,31
+2024-08-16,ORD-10502,Nina D.,nina@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,1,1.89,Friday,2024-08,33
+2024-05-05,ORD-10503,Hamed P.,hamed@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Sunday,2024-05,18
+2024-05-16,ORD-10504,Yasmin R.,yasmin@example.com,Almere,Baharat,Spice Blends,3.4,3.4,2,6.8,Thursday,2024-05,20
+2024-10-27,ORD-10505,Yasmin R.,yasmin@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-10,43
+2024-07-11,ORD-10506,Sara J.,sara@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Thursday,2024-07,28
+2024-06-09,ORD-10507,Farhad M.,farhad@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Sunday,2024-06,23
+2024-10-22,ORD-10508,Sara J.,sara@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Tuesday,2024-10,43
+2024-05-15,ORD-10509,Layla A.,layla@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Wednesday,2024-05,20
+2024-10-18,ORD-10510,Mohammad K.,mohammad@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Friday,2024-10,42
+2024-05-03,ORD-10511,Mohammad K.,mohammad@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Friday,2024-05,18
+2024-07-06,ORD-10512,Mohammad K.,mohammad@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-07,27
+2024-05-31,ORD-10513,Ali Reza,ali@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Friday,2024-05,22
+2024-07-07,ORD-10514,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-07,27
+2024-05-15,ORD-10515,Saeed T.,saeed@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-05,20
+2024-10-20,ORD-10516,Sara J.,sara@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,1,3.4,Sunday,2024-10,42
+2024-05-12,ORD-10517,Saeed T.,saeed@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-05,19
+2024-05-10,ORD-10518,Farhad M.,farhad@example.com,Groningen,Sumac,Single Spice,2.5,2.5,2,5.0,Friday,2024-05,19
+2024-07-21,ORD-10519,Omid S.,omid@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Sunday,2024-07,29
+2024-10-20,ORD-10520,Ali Reza,ali@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-10,42
+2024-08-11,ORD-10521,Sara J.,sara@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,1,4.81,Sunday,2024-08,32
+2024-07-23,ORD-10522,Sara J.,sara@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Tuesday,2024-07,30
+2024-09-22,ORD-10523,Omid S.,omid@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-09,38
+2024-06-20,ORD-10524,Farhad M.,farhad@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.06,1,2.06,Thursday,2024-06,25
+2024-06-29,ORD-10525,Farhad M.,farhad@example.com,The Hague,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-06,26
+2024-10-16,ORD-10526,Yasmin R.,yasmin@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.45,2,2.9,Wednesday,2024-10,42
+2024-09-03,ORD-10527,Ali Reza,ali@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.33,2,8.66,Tuesday,2024-09,36
+2024-08-14,ORD-10528,Nina D.,nina@example.com,Haarlem,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Wednesday,2024-08,33
+2024-06-04,ORD-10529,Yasmin R.,yasmin@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Tuesday,2024-06,23
+2024-10-17,ORD-10530,Mohammad K.,mohammad@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-10,42
+2024-08-09,ORD-10531,Nina D.,nina@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,1,1.89,Friday,2024-08,32
+2024-06-21,ORD-10532,Mohammad K.,mohammad@example.com,Rotterdam,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Friday,2024-06,25
+2024-07-20,ORD-10533,Yasmin R.,yasmin@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Saturday,2024-07,29
+2024-08-24,ORD-10534,Omid S.,omid@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-08,34
+2024-06-10,ORD-10535,Omid S.,omid@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Monday,2024-06,24
+2024-06-07,ORD-10536,Sara J.,sara@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Friday,2024-06,23
+2024-10-21,ORD-10537,Omid S.,omid@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.06,2,4.12,Monday,2024-10,43
+2024-09-20,ORD-10538,Farhad M.,farhad@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Friday,2024-09,38
+2024-06-01,ORD-10539,Ali Reza,ali@example.com,Amsterdam,Sumac,Single Spice,2.5,1.88,1,1.88,Saturday,2024-06,22
+2024-10-23,ORD-10540,Sara J.,sara@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-10,43
+2024-10-13,ORD-10541,Saeed T.,saeed@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-10,41
+2024-06-01,ORD-10542,Ali Reza,ali@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.29,3,9.870000000000001,Saturday,2024-06,22
+2024-08-10,ORD-10543,Saeed T.,saeed@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Saturday,2024-08,32
+2024-07-30,ORD-10544,Layla A.,layla@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.81,1,4.81,Tuesday,2024-07,31
+2024-05-09,ORD-10545,Hamed P.,hamed@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,2,9.62,Thursday,2024-05,19
+2024-08-31,ORD-10546,Ali Reza,ali@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,2,9.62,Saturday,2024-08,35
+2024-06-21,ORD-10547,Farhad M.,farhad@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,2,6.8,Friday,2024-06,25
+2024-07-31,ORD-10548,Saeed T.,saeed@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-07,31
+2024-07-22,ORD-10549,Yasmin R.,yasmin@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.47,1,2.47,Monday,2024-07,30
+2024-07-11,ORD-10550,Ali Reza,ali@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,2,6.8,Thursday,2024-07,28
+2024-06-29,ORD-10551,Mohammad K.,mohammad@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-06,26
+2024-09-14,ORD-10552,Ali Reza,ali@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Saturday,2024-09,37
+2024-07-30,ORD-10553,Mohammad K.,mohammad@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,3,7.5,Tuesday,2024-07,31
+2024-10-26,ORD-10554,Nina D.,nina@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-10,43
+2024-06-06,ORD-10555,Hamed P.,hamed@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-06,23
+2024-09-03,ORD-10556,Ali Reza,ali@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,3.94,1,3.94,Tuesday,2024-09,36
+2024-09-12,ORD-10557,Saeed T.,saeed@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-09,37
+2024-06-03,ORD-10558,Nina D.,nina@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.09,2,8.18,Monday,2024-06,23
+2024-10-28,ORD-10559,Mohammad K.,mohammad@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Monday,2024-10,44
+2024-08-04,ORD-10560,Yasmin R.,yasmin@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Sunday,2024-08,31
+2024-06-10,ORD-10561,Yasmin R.,yasmin@example.com,Haarlem,Paprika Mild,Single Spice,4.55,3.87,1,3.87,Monday,2024-06,24
+2024-10-18,ORD-10562,Hamed P.,hamed@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Friday,2024-10,42
+2024-07-15,ORD-10563,Mohammad K.,mohammad@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Monday,2024-07,29
+2024-08-09,ORD-10564,Hamed P.,hamed@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-08,32
+2024-06-26,ORD-10565,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-06,26
+2024-07-28,ORD-10566,Nina D.,nina@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Sunday,2024-07,30
+2024-10-11,ORD-10567,Nina D.,nina@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Friday,2024-10,41
+2024-10-25,ORD-10568,Sara J.,sara@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,3,14.43,Friday,2024-10,43
+2024-05-01,ORD-10569,Ali Reza,ali@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-05,18
+2024-08-14,ORD-10570,Saeed T.,saeed@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Wednesday,2024-08,33
+2024-08-31,ORD-10571,Hamed P.,hamed@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-08,35
+2024-07-15,ORD-10572,Ali Reza,ali@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,1,4.81,Monday,2024-07,29
+2024-07-27,ORD-10573,Mohammad K.,mohammad@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Saturday,2024-07,30
+2024-05-24,ORD-10574,Nina D.,nina@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Friday,2024-05,21
+2024-06-12,ORD-10575,Hamed P.,hamed@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.33,1,2.33,Wednesday,2024-06,24
+2024-06-18,ORD-10576,Yasmin R.,yasmin@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,1,4.81,Tuesday,2024-06,25
+2024-05-13,ORD-10577,Yasmin R.,yasmin@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Monday,2024-05,20
+2024-05-23,ORD-10578,Omid S.,omid@example.com,Haarlem,Sumac,Single Spice,2.5,2.25,1,2.25,Thursday,2024-05,21
+2024-10-11,ORD-10579,Omid S.,omid@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Friday,2024-10,41
+2024-08-10,ORD-10580,Saeed T.,saeed@example.com,Haarlem,Za’atar,Spice Blends,4.81,3.61,1,3.61,Saturday,2024-08,32
+2024-08-03,ORD-10581,Yasmin R.,yasmin@example.com,The Hague,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-08,31
+2024-08-21,ORD-10582,Saeed T.,saeed@example.com,Almere,Sumac,Single Spice,2.5,2.5,2,5.0,Wednesday,2024-08,34
+2024-05-16,ORD-10583,Mohammad K.,mohammad@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Thursday,2024-05,20
+2024-08-14,ORD-10584,Hamed P.,hamed@example.com,Eindhoven,Baharat,Spice Blends,3.4,2.55,2,5.1,Wednesday,2024-08,33
+2024-08-16,ORD-10585,Farhad M.,farhad@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Friday,2024-08,33
+2024-07-16,ORD-10586,Sara J.,sara@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Tuesday,2024-07,29
+2024-09-24,ORD-10587,Hamed P.,hamed@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Tuesday,2024-09,39
+2024-06-14,ORD-10588,Mohammad K.,mohammad@example.com,Eindhoven,Sumac,Single Spice,2.5,1.88,1,1.88,Friday,2024-06,24
+2024-10-22,ORD-10589,Yasmin R.,yasmin@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Tuesday,2024-10,43
+2024-07-21,ORD-10590,Sara J.,sara@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-07,29
+2024-07-23,ORD-10591,Omid S.,omid@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Tuesday,2024-07,30
+2024-09-28,ORD-10592,Farhad M.,farhad@example.com,Groningen,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-09,39
+2024-09-23,ORD-10593,Hamed P.,hamed@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-09,39
+2024-07-13,ORD-10594,Farhad M.,farhad@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Saturday,2024-07,28
+2024-09-02,ORD-10595,Hamed P.,hamed@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,3.29,1,3.29,Monday,2024-09,36
+2024-10-06,ORD-10596,Hamed P.,hamed@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Sunday,2024-10,40
+2024-10-24,ORD-10597,Layla A.,layla@example.com,Amsterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-10,43
+2024-05-06,ORD-10598,Nina D.,nina@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,2,9.62,Monday,2024-05,19
+2024-10-26,ORD-10599,Sara J.,sara@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Saturday,2024-10,43
+2024-08-22,ORD-10600,Nina D.,nina@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Thursday,2024-08,34
+2024-06-18,ORD-10601,Saeed T.,saeed@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-06,25
+2024-08-04,ORD-10602,Ali Reza,ali@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Sunday,2024-08,31
+2024-08-12,ORD-10603,Mohammad K.,mohammad@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.47,1,2.47,Monday,2024-08,33
+2024-07-03,ORD-10604,Ali Reza,ali@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Wednesday,2024-07,27
+2024-06-20,ORD-10605,Omid S.,omid@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,3,5.67,Thursday,2024-06,25
+2024-06-01,ORD-10606,Ali Reza,ali@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Saturday,2024-06,22
+2024-06-15,ORD-10607,Saeed T.,saeed@example.com,The Hague,Paprika Mild,Single Spice,4.55,3.87,3,11.61,Saturday,2024-06,24
+2024-10-24,ORD-10608,Sara J.,sara@example.com,Almere,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Thursday,2024-10,43
+2024-09-24,ORD-10609,Layla A.,layla@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Tuesday,2024-09,39
+2024-10-14,ORD-10610,Yasmin R.,yasmin@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Monday,2024-10,42
+2024-10-13,ORD-10611,Mohammad K.,mohammad@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-10,41
+2024-10-12,ORD-10612,Omid S.,omid@example.com,Groningen,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Saturday,2024-10,41
+2024-07-04,ORD-10613,Layla A.,layla@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,2,9.62,Thursday,2024-07,27
+2024-08-10,ORD-10614,Hamed P.,hamed@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Saturday,2024-08,32
+2024-08-04,ORD-10615,Farhad M.,farhad@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,2,9.62,Sunday,2024-08,31
+2024-05-17,ORD-10616,Nina D.,nina@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Friday,2024-05,20
+2024-10-15,ORD-10617,Omid S.,omid@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Tuesday,2024-10,42
+2024-05-15,ORD-10618,Hamed P.,hamed@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Wednesday,2024-05,20
+2024-05-07,ORD-10619,Saeed T.,saeed@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,2,9.62,Tuesday,2024-05,19
+2024-08-08,ORD-10620,Ali Reza,ali@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Thursday,2024-08,32
+2024-10-23,ORD-10621,Farhad M.,farhad@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Wednesday,2024-10,43
+2024-10-16,ORD-10622,Farhad M.,farhad@example.com,Utrecht,Za’atar,Spice Blends,4.81,4.33,3,12.99,Wednesday,2024-10,42
+2024-07-06,ORD-10623,Farhad M.,farhad@example.com,Utrecht,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Saturday,2024-07,27
+2024-07-30,ORD-10624,Layla A.,layla@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Tuesday,2024-07,31
+2024-08-04,ORD-10625,Omid S.,omid@example.com,Almere,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-08,31
+2024-05-14,ORD-10626,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Tuesday,2024-05,20
+2024-05-31,ORD-10627,Yasmin R.,yasmin@example.com,Almere,Cumin Seeds,Single Spice,5.51,4.96,1,4.96,Friday,2024-05,22
+2024-06-21,ORD-10628,Nina D.,nina@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Friday,2024-06,25
+2024-06-06,ORD-10629,Nina D.,nina@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Thursday,2024-06,23
+2024-06-15,ORD-10630,Nina D.,nina@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-06,24
+2024-06-13,ORD-10631,Hamed P.,hamed@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-06,24
+2024-06-03,ORD-10632,Hamed P.,hamed@example.com,Groningen,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Monday,2024-06,23
+2024-08-07,ORD-10633,Ali Reza,ali@example.com,Amsterdam,Baharat,Spice Blends,3.4,2.89,1,2.89,Wednesday,2024-08,32
+2024-07-22,ORD-10634,Farhad M.,farhad@example.com,Eindhoven,Shoarma kruiden,Spice Blends,4.38,4.38,3,13.14,Monday,2024-07,30
+2024-07-03,ORD-10635,Layla A.,layla@example.com,The Hague,Za’atar,Spice Blends,4.81,3.61,2,7.22,Wednesday,2024-07,27
+2024-09-28,ORD-10636,Omid S.,omid@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Saturday,2024-09,39
+2024-07-14,ORD-10637,Saeed T.,saeed@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-07,28
+2024-07-27,ORD-10638,Saeed T.,saeed@example.com,The Hague,Sumac,Single Spice,2.5,1.88,1,1.88,Saturday,2024-07,30
+2024-06-28,ORD-10639,Layla A.,layla@example.com,Utrecht,Sumac,Single Spice,2.5,2.5,2,5.0,Friday,2024-06,26
+2024-09-07,ORD-10640,Mohammad K.,mohammad@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Saturday,2024-09,36
+2024-08-05,ORD-10641,Omid S.,omid@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Monday,2024-08,32
+2024-05-28,ORD-10642,Ali Reza,ali@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Tuesday,2024-05,22
+2024-06-01,ORD-10643,Farhad M.,farhad@example.com,Almere,Turmeric,Single Spice,1.89,1.89,1,1.89,Saturday,2024-06,22
+2024-10-25,ORD-10644,Ali Reza,ali@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Friday,2024-10,43
+2024-09-11,ORD-10645,Omid S.,omid@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Wednesday,2024-09,37
+2024-09-08,ORD-10646,Hamed P.,hamed@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,2,9.62,Sunday,2024-09,36
+2024-06-20,ORD-10647,Hamed P.,hamed@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Thursday,2024-06,25
+2024-07-31,ORD-10648,Yasmin R.,yasmin@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.06,1,2.06,Wednesday,2024-07,31
+2024-10-24,ORD-10649,Saeed T.,saeed@example.com,The Hague,Sumac,Single Spice,2.5,2.5,1,2.5,Thursday,2024-10,43
+2024-09-24,ORD-10650,Saeed T.,saeed@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Tuesday,2024-09,39
+2024-05-26,ORD-10651,Omid S.,omid@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,1,1.89,Sunday,2024-05,21
+2024-07-07,ORD-10652,Saeed T.,saeed@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-07,27
+2024-07-14,ORD-10653,Nina D.,nina@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-07,28
+2024-05-12,ORD-10654,Ali Reza,ali@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Sunday,2024-05,19
+2024-10-07,ORD-10655,Omid S.,omid@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-10,41
+2024-05-30,ORD-10656,Yasmin R.,yasmin@example.com,Groningen,Turmeric,Single Spice,1.89,1.89,2,3.78,Thursday,2024-05,22
+2024-10-24,ORD-10657,Saeed T.,saeed@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Thursday,2024-10,43
+2024-05-27,ORD-10658,Yasmin R.,yasmin@example.com,Haarlem,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Monday,2024-05,22
+2024-10-04,ORD-10659,Yasmin R.,yasmin@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.47,2,2.94,Friday,2024-10,40
+2024-09-02,ORD-10660,Sara J.,sara@example.com,Groningen,Turmeric,Single Spice,1.89,1.61,3,4.83,Monday,2024-09,36
+2024-07-20,ORD-10661,Ali Reza,ali@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Saturday,2024-07,29
+2024-10-27,ORD-10662,Hamed P.,hamed@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-10,43
+2024-09-01,ORD-10663,Nina D.,nina@example.com,Groningen,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Sunday,2024-09,35
+2024-10-04,ORD-10664,Ali Reza,ali@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,2,5.48,Friday,2024-10,40
+2024-09-04,ORD-10665,Mohammad K.,mohammad@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-09,36
+2024-07-11,ORD-10666,Ali Reza,ali@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,2,6.8,Thursday,2024-07,28
+2024-06-30,ORD-10667,Sara J.,sara@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-06,26
+2024-05-23,ORD-10668,Saeed T.,saeed@example.com,Haarlem,Paprika Mild,Single Spice,4.55,3.41,3,10.23,Thursday,2024-05,21
+2024-10-15,ORD-10669,Ali Reza,ali@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Tuesday,2024-10,42
+2024-09-18,ORD-10670,Ali Reza,ali@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Wednesday,2024-09,38
+2024-07-17,ORD-10671,Farhad M.,farhad@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,1,1.89,Wednesday,2024-07,29
+2024-05-14,ORD-10672,Layla A.,layla@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Tuesday,2024-05,20
+2024-10-01,ORD-10673,Saeed T.,saeed@example.com,The Hague,Turmeric,Single Spice,1.89,1.7,1,1.7,Tuesday,2024-10,40
+2024-07-27,ORD-10674,Nina D.,nina@example.com,Almere,Baharat,Spice Blends,3.4,3.4,3,10.2,Saturday,2024-07,30
+2024-05-28,ORD-10675,Ali Reza,ali@example.com,Utrecht,Turmeric,Single Spice,1.89,1.42,1,1.42,Tuesday,2024-05,22
+2024-07-05,ORD-10676,Hamed P.,hamed@example.com,Eindhoven,Sumac,Single Spice,2.5,1.88,1,1.88,Friday,2024-07,27
+2024-08-26,ORD-10677,Layla A.,layla@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Monday,2024-08,35
+2024-10-10,ORD-10678,Hamed P.,hamed@example.com,Rotterdam,Turmeric,Single Spice,1.89,1.89,2,3.78,Thursday,2024-10,41
+2024-09-07,ORD-10679,Mohammad K.,mohammad@example.com,Haarlem,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-09,36
+2024-09-19,ORD-10680,Yasmin R.,yasmin@example.com,Haarlem,Baharat,Spice Blends,3.4,3.4,1,3.4,Thursday,2024-09,38
+2024-10-25,ORD-10681,Hamed P.,hamed@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.33,2,4.66,Friday,2024-10,43
+2024-08-07,ORD-10682,Yasmin R.,yasmin@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Wednesday,2024-08,32
+2024-07-15,ORD-10683,Saeed T.,saeed@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Monday,2024-07,29
+2024-09-09,ORD-10684,Omid S.,omid@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,1,3.4,Monday,2024-09,37
+2024-06-23,ORD-10685,Hamed P.,hamed@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Sunday,2024-06,25
+2024-10-14,ORD-10686,Mohammad K.,mohammad@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Monday,2024-10,42
+2024-08-31,ORD-10687,Hamed P.,hamed@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,2,6.8,Saturday,2024-08,35
+2024-05-04,ORD-10688,Farhad M.,farhad@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-05,18
+2024-10-19,ORD-10689,Ali Reza,ali@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,1,4.81,Saturday,2024-10,42
+2024-07-13,ORD-10690,Omid S.,omid@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-07,28
+2024-06-22,ORD-10691,Farhad M.,farhad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Saturday,2024-06,25
+2024-10-05,ORD-10692,Farhad M.,farhad@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,2,6.8,Saturday,2024-10,40
+2024-10-26,ORD-10693,Omid S.,omid@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Saturday,2024-10,43
+2024-07-20,ORD-10694,Farhad M.,farhad@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-07,29
+2024-10-06,ORD-10695,Saeed T.,saeed@example.com,Eindhoven,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Sunday,2024-10,40
+2024-10-02,ORD-10696,Layla A.,layla@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,3,14.43,Wednesday,2024-10,40
+2024-05-20,ORD-10697,Mohammad K.,mohammad@example.com,Utrecht,Baharat,Spice Blends,3.4,3.4,2,6.8,Monday,2024-05,21
+2024-07-11,ORD-10698,Farhad M.,farhad@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.33,1,2.33,Thursday,2024-07,28
+2024-07-24,ORD-10699,Saeed T.,saeed@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,3.72,2,7.44,Wednesday,2024-07,30
+2024-05-14,ORD-10700,Hamed P.,hamed@example.com,Almere,Turmeric,Single Spice,1.89,1.89,2,3.78,Tuesday,2024-05,20
+2024-07-31,ORD-10701,Sara J.,sara@example.com,The Hague,Baharat,Spice Blends,3.4,3.06,2,6.12,Wednesday,2024-07,31
+2024-05-18,ORD-10702,Farhad M.,farhad@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Saturday,2024-05,20
+2024-05-24,ORD-10703,Nina D.,nina@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Friday,2024-05,21
+2024-08-01,ORD-10704,Omid S.,omid@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Thursday,2024-08,31
+2024-10-14,ORD-10705,Ali Reza,ali@example.com,Rotterdam,Paprika Mild,Single Spice,4.55,4.55,3,13.649999999999999,Monday,2024-10,42
+2024-10-05,ORD-10706,Hamed P.,hamed@example.com,Eindhoven,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Saturday,2024-10,40
+2024-08-06,ORD-10707,Sara J.,sara@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,1,4.81,Tuesday,2024-08,32
+2024-05-07,ORD-10708,Farhad M.,farhad@example.com,The Hague,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-05,19
+2024-09-02,ORD-10709,Ali Reza,ali@example.com,Almere,Sumac,Single Spice,2.5,2.5,1,2.5,Monday,2024-09,36
+2024-05-25,ORD-10710,Mohammad K.,mohammad@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.45,3,4.35,Saturday,2024-05,21
+2024-08-17,ORD-10711,Sara J.,sara@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,3,10.2,Saturday,2024-08,33
+2024-08-20,ORD-10712,Sara J.,sara@example.com,Utrecht,Shoarma kruiden,Spice Blends,4.38,4.38,1,4.38,Tuesday,2024-08,34
+2024-05-10,ORD-10713,Sara J.,sara@example.com,Rotterdam,Shoarma kruiden,Spice Blends,4.38,3.72,2,7.44,Friday,2024-05,19
+2024-05-19,ORD-10714,Hamed P.,hamed@example.com,Eindhoven,Za’atar,Spice Blends,4.81,4.81,2,9.62,Sunday,2024-05,20
+2024-10-09,ORD-10715,Yasmin R.,yasmin@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Wednesday,2024-10,41
+2024-05-02,ORD-10716,Hamed P.,hamed@example.com,Rotterdam,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Thursday,2024-05,18
+2024-09-06,ORD-10717,Sara J.,sara@example.com,Almere,Za’atar,Spice Blends,4.81,4.81,1,4.81,Friday,2024-09,36
+2024-08-21,ORD-10718,Yasmin R.,yasmin@example.com,Groningen,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Wednesday,2024-08,34
+2024-06-26,ORD-10719,Mohammad K.,mohammad@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,3,10.2,Wednesday,2024-06,26
+2024-06-06,ORD-10720,Omid S.,omid@example.com,The Hague,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Thursday,2024-06,23
+2024-06-06,ORD-10721,Sara J.,sara@example.com,Amsterdam,Shoarma kruiden,Spice Blends,4.38,4.38,2,8.76,Thursday,2024-06,23
+2024-09-15,ORD-10722,Farhad M.,farhad@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.09,1,4.09,Sunday,2024-09,37
+2024-08-14,ORD-10723,Farhad M.,farhad@example.com,Utrecht,Ras el Hanout,Spice Blends,2.74,2.33,1,2.33,Wednesday,2024-08,33
+2024-05-30,ORD-10724,Mohammad K.,mohammad@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,2,6.8,Thursday,2024-05,22
+2024-05-19,ORD-10725,Omid S.,omid@example.com,Rotterdam,Za’atar,Spice Blends,4.81,3.61,1,3.61,Sunday,2024-05,20
+2024-07-31,ORD-10726,Mohammad K.,mohammad@example.com,Eindhoven,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Wednesday,2024-07,31
+2024-06-19,ORD-10727,Nina D.,nina@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,3,5.67,Wednesday,2024-06,25
+2024-07-18,ORD-10728,Hamed P.,hamed@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Thursday,2024-07,29
+2024-08-18,ORD-10729,Mohammad K.,mohammad@example.com,Amsterdam,Paprika Mild,Single Spice,4.55,4.09,3,12.27,Sunday,2024-08,33
+2024-10-12,ORD-10730,Yasmin R.,yasmin@example.com,Almere,Paprika Mild,Single Spice,4.55,3.87,2,7.74,Saturday,2024-10,41
+2024-08-27,ORD-10731,Saeed T.,saeed@example.com,The Hague,Za’atar,Spice Blends,4.81,4.81,1,4.81,Tuesday,2024-08,35
+2024-06-14,ORD-10732,Hamed P.,hamed@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.81,1,4.81,Friday,2024-06,24
+2024-09-15,ORD-10733,Layla A.,layla@example.com,Almere,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Sunday,2024-09,37
+2024-09-07,ORD-10734,Ali Reza,ali@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,2,3.26,Saturday,2024-09,36
+2024-07-06,ORD-10735,Farhad M.,farhad@example.com,Haarlem,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Saturday,2024-07,27
+2024-09-28,ORD-10736,Omid S.,omid@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,1,1.89,Saturday,2024-09,39
+2024-08-10,ORD-10737,Nina D.,nina@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,2,5.0,Saturday,2024-08,32
+2024-10-23,ORD-10738,Mohammad K.,mohammad@example.com,Utrecht,Turmeric,Single Spice,1.89,1.7,3,5.1,Wednesday,2024-10,43
+2024-09-01,ORD-10739,Nina D.,nina@example.com,Amsterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-09,35
+2024-05-17,ORD-10740,Omid S.,omid@example.com,The Hague,Sumac,Single Spice,2.5,2.25,2,4.5,Friday,2024-05,20
+2024-08-01,ORD-10741,Yasmin R.,yasmin@example.com,Haarlem,Turmeric,Single Spice,1.89,1.89,1,1.89,Thursday,2024-08,31
+2024-10-14,ORD-10742,Nina D.,nina@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,1,3.4,Monday,2024-10,42
+2024-07-07,ORD-10743,Hamed P.,hamed@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Sunday,2024-07,27
+2024-09-28,ORD-10744,Sara J.,sara@example.com,Almere,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Saturday,2024-09,39
+2024-09-10,ORD-10745,Yasmin R.,yasmin@example.com,The Hague,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Tuesday,2024-09,37
+2024-10-02,ORD-10746,Ali Reza,ali@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,2,3.78,Wednesday,2024-10,40
+2024-10-12,ORD-10747,Omid S.,omid@example.com,Eindhoven,Ras el Hanout,Spice Blends,2.74,2.33,2,4.66,Saturday,2024-10,41
+2024-05-31,ORD-10748,Layla A.,layla@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Friday,2024-05,22
+2024-10-20,ORD-10749,Saeed T.,saeed@example.com,Haarlem,Sumac,Single Spice,2.5,2.5,3,7.5,Sunday,2024-10,42
+2024-08-14,ORD-10750,Ali Reza,ali@example.com,Eindhoven,Shoarma kruiden,Spice Blends,4.38,3.94,1,3.94,Wednesday,2024-08,33
+2024-10-09,ORD-10751,Farhad M.,farhad@example.com,Amsterdam,Cinnamon Ground,Single Spice,1.63,1.47,1,1.47,Wednesday,2024-10,41
+2024-06-16,ORD-10752,Farhad M.,farhad@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Sunday,2024-06,24
+2024-05-05,ORD-10753,Omid S.,omid@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,2,5.0,Sunday,2024-05,18
+2024-09-01,ORD-10754,Mohammad K.,mohammad@example.com,Eindhoven,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-09,35
+2024-06-16,ORD-10755,Hamed P.,hamed@example.com,Almere,Ras el Hanout,Spice Blends,2.74,2.74,1,2.74,Sunday,2024-06,24
+2024-08-25,ORD-10756,Hamed P.,hamed@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-08,34
+2024-05-28,ORD-10757,Ali Reza,ali@example.com,Eindhoven,Baharat,Spice Blends,3.4,3.4,2,6.8,Tuesday,2024-05,22
+2024-10-23,ORD-10758,Yasmin R.,yasmin@example.com,Utrecht,Cinnamon Ground,Single Spice,1.63,1.22,2,2.44,Wednesday,2024-10,43
+2024-10-01,ORD-10759,Ali Reza,ali@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,1,1.61,Tuesday,2024-10,40
+2024-10-02,ORD-10760,Farhad M.,farhad@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Wednesday,2024-10,40
+2024-05-12,ORD-10761,Farhad M.,farhad@example.com,Groningen,Sumac,Single Spice,2.5,2.5,2,5.0,Sunday,2024-05,19
+2024-08-06,ORD-10762,Nina D.,nina@example.com,Rotterdam,Cumin Seeds,Single Spice,5.51,4.13,1,4.13,Tuesday,2024-08,32
+2024-05-22,ORD-10763,Omid S.,omid@example.com,Groningen,Za’atar,Spice Blends,4.81,4.81,2,9.62,Wednesday,2024-05,21
+2024-09-11,ORD-10764,Sara J.,sara@example.com,Amsterdam,Cumin Seeds,Single Spice,5.51,5.51,3,16.53,Wednesday,2024-09,37
+2024-07-20,ORD-10765,Yasmin R.,yasmin@example.com,The Hague,Donerkruiden,Spice Blends,1.61,1.37,1,1.37,Saturday,2024-07,29
+2024-09-15,ORD-10766,Yasmin R.,yasmin@example.com,The Hague,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Sunday,2024-09,37
+2024-08-10,ORD-10767,Layla A.,layla@example.com,Groningen,Baharat,Spice Blends,3.4,3.4,2,6.8,Saturday,2024-08,32
+2024-06-15,ORD-10768,Nina D.,nina@example.com,Haarlem,Za’atar,Spice Blends,4.81,4.81,2,9.62,Saturday,2024-06,24
+2024-07-28,ORD-10769,Yasmin R.,yasmin@example.com,Utrecht,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Sunday,2024-07,30
+2024-10-27,ORD-10770,Mohammad K.,mohammad@example.com,Rotterdam,Sumac,Single Spice,2.5,2.5,1,2.5,Sunday,2024-10,43
+2024-09-18,ORD-10771,Hamed P.,hamed@example.com,Amsterdam,Ras el Hanout,Spice Blends,2.74,2.74,3,8.22,Wednesday,2024-09,38
+2024-05-02,ORD-10772,Sara J.,sara@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,2,3.78,Thursday,2024-05,18
+2024-05-23,ORD-10773,Sara J.,sara@example.com,Almere,Sumac,Single Spice,2.5,2.5,2,5.0,Thursday,2024-05,21
+2024-05-10,ORD-10774,Yasmin R.,yasmin@example.com,Groningen,Cinnamon Ground,Single Spice,1.63,1.63,1,1.63,Friday,2024-05,19
+2024-09-30,ORD-10775,Ali Reza,ali@example.com,Utrecht,Turmeric,Single Spice,1.89,1.89,1,1.89,Monday,2024-09,40
+2024-10-16,ORD-10776,Farhad M.,farhad@example.com,Almere,Sumac,Single Spice,2.5,2.25,2,4.5,Wednesday,2024-10,42
+2024-06-13,ORD-10777,Ali Reza,ali@example.com,The Hague,Sumac,Single Spice,2.5,2.5,1,2.5,Thursday,2024-06,24
+2024-05-23,ORD-10778,Omid S.,omid@example.com,Groningen,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Thursday,2024-05,21
+2024-09-28,ORD-10779,Layla A.,layla@example.com,Amsterdam,Donerkruiden,Spice Blends,1.61,1.61,2,3.22,Saturday,2024-09,39
+2024-07-12,ORD-10780,Farhad M.,farhad@example.com,The Hague,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Friday,2024-07,28
+2024-06-27,ORD-10781,Hamed P.,hamed@example.com,Eindhoven,Turmeric,Single Spice,1.89,1.89,2,3.78,Thursday,2024-06,26
+2024-05-02,ORD-10782,Omid S.,omid@example.com,Utrecht,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Thursday,2024-05,18
+2024-05-19,ORD-10783,Farhad M.,farhad@example.com,Almere,Paprika Mild,Single Spice,4.55,4.55,2,9.1,Sunday,2024-05,20
+2024-07-05,ORD-10784,Farhad M.,farhad@example.com,Almere,Turmeric,Single Spice,1.89,1.89,2,3.78,Friday,2024-07,27
+2024-09-01,ORD-10785,Layla A.,layla@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-09,35
+2024-05-08,ORD-10786,Saeed T.,saeed@example.com,Rotterdam,Za’atar,Spice Blends,4.81,4.33,3,12.99,Wednesday,2024-05,19
+2024-10-27,ORD-10787,Layla A.,layla@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,2,11.02,Sunday,2024-10,43
+2024-09-15,ORD-10788,Ali Reza,ali@example.com,Almere,Sumac,Single Spice,2.5,2.5,2,5.0,Sunday,2024-09,37
+2024-10-20,ORD-10789,Nina D.,nina@example.com,Rotterdam,Baharat,Spice Blends,3.4,3.4,2,6.8,Sunday,2024-10,42
+2024-07-20,ORD-10790,Nina D.,nina@example.com,Eindhoven,Cinnamon Ground,Single Spice,1.63,1.63,3,4.89,Saturday,2024-07,29
+2024-10-22,ORD-10791,Layla A.,layla@example.com,Haarlem,Sumac,Single Spice,2.5,2.25,1,2.25,Tuesday,2024-10,43
+2024-06-22,ORD-10792,Layla A.,layla@example.com,Eindhoven,Sumac,Single Spice,2.5,2.5,1,2.5,Saturday,2024-06,25
+2024-06-09,ORD-10793,Sara J.,sara@example.com,Rotterdam,Donerkruiden,Spice Blends,1.61,1.61,3,4.83,Sunday,2024-06,23
+2024-09-04,ORD-10794,Hamed P.,hamed@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,2,6.8,Wednesday,2024-09,36
+2024-08-04,ORD-10795,Hamed P.,hamed@example.com,The Hague,Turmeric,Single Spice,1.89,1.89,2,3.78,Sunday,2024-08,31
+2024-07-10,ORD-10796,Saeed T.,saeed@example.com,Utrecht,Baharat,Spice Blends,3.4,3.4,1,3.4,Wednesday,2024-07,28
+2024-09-25,ORD-10797,Mohammad K.,mohammad@example.com,Amsterdam,Baharat,Spice Blends,3.4,3.4,2,6.8,Wednesday,2024-09,39
+2024-09-16,ORD-10798,Ali Reza,ali@example.com,The Hague,Cumin Seeds,Single Spice,5.51,5.51,1,5.51,Monday,2024-09,38
+2024-08-26,ORD-10799,Sara J.,sara@example.com,Haarlem,Paprika Mild,Single Spice,4.55,4.55,1,4.55,Monday,2024-08,35
